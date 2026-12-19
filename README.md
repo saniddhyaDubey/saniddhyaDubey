@@ -2,7 +2,7 @@
 
 <img align='right' src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGltMmJhYzBtOG5xaGE2aTZ0NnRrazRkaXByZ283Mzk0dXEzeXF5biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JqmupuTVZYaQX5s094/giphy.gif" width="200">
 
-<p><em> New Grad Software Engineer · UNC Charlotte '26 💻 </em></p>
+<p><em> Systems & Software Engineer 💻 </em></p>
 
 [![GitHub SaniddhyaDubey](https://img.shields.io/github/followers/saniddhyaDubey?label=follow&style=social)](https://github.com/saniddhyaDubey)
 
@@ -11,22 +11,22 @@
 class Saniddhya {
 public:
     vector<string> pronouns = {"he", "him"};
-    vector<string> stack = {"TypeScript", "Python"};
-    vector<string> tools = {"Linux", "Render", "Git"};
-    vector<string> domain = {"Backend Development", "Algorithms"};
+    vector<string> stack = {"C", "C++", "Rust", "Python"};
+    vector<string> tools = {"Linux", "Git", "Agentic Dev"};
+    vector<string> domain = {"Systems", "Algorithms"};
 
     struct CurrentWork {
-        vector<string> building = {
-            "standardization services in healthcare"
+        vector<string> working = {
+            "EC2"
         };
         vector<string> exploring = {
             "learning more algorithms and maths to solve hard problems",
-            "AI powered codebases"
+            "Virtualization"
         };
     } now;
 
     void connect() {
-        cout << "Obsessed with computer science." << endl;
+        cout << "Let's grab a coffee (;" << endl;
     }
 };
 ```
